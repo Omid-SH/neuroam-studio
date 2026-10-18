@@ -209,6 +209,20 @@ already points at it) — that's a one-time manual step on readthedocs.org's
 own dashboard (import the repo, no config needed beyond what's already
 committed), not something this repo can do on its own.
 
+## Affiliation and funding
+
+NeuroAM Studio is developed within the
+[USC Institute for Technology and Medical Systems (ITEMS)](https://itemsusc.org/),
+a joint Keck–Viterbi initiative advancing engineering and medicine for
+neurotechnology and neuroprosthetics.
+
+This material is based upon work supported by the U.S. National Science
+Foundation under Award No.
+[2121164](https://www.nsf.gov/awardsearch/showAward?AWD_ID=2121164). Any
+opinions, findings, conclusions, or recommendations expressed in this material
+are those of the authors and do not necessarily reflect the views of the
+National Science Foundation.
+
 ## Scope
 
 The current solver is resistive and quasi-static; electrodes are
