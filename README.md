@@ -1,5 +1,11 @@
 # NeuroAM Studio
 
+> **License:** Publicly available at no cost for non-commercial research and
+> education. Commercial use, sale, redistribution, and republication of the
+> package or any part of it are prohibited. Predefined models require their
+> reference publications to be cited. See [License](LICENSE) and
+> [Model citations](docs/MODEL_CITATIONS.md).
+
 **A reproducible, multiscale Admittance Method + NEURON workflow.** NeuroAM
 Studio solves bioelectric fields on voxel anatomy, registers electrodes in
 physical units, couples extracellular potential to compartmental neuronal
@@ -222,6 +228,20 @@ Foundation under Award No.
 opinions, findings, conclusions, or recommendations expressed in this material
 are those of the authors and do not necessarily reflect the views of the
 National Science Foundation.
+
+## License and model citation
+
+NeuroAM Studio is distributed under the
+[NeuroAM Studio Public Non-Commercial Research License 1.0](LICENSE). It is
+source-available for non-commercial research, education, and personal study;
+it is not licensed for commercial use, sale, redistribution, republication,
+or incorporation into another package or service.
+
+Scientific results produced with NeuroAM may be published. Publications must
+identify NeuroAM Studio, and use of a supplied model, morphology, montage, or
+configuration requires the corresponding references in
+[Model citations](docs/MODEL_CITATIONS.md) and any additional citations in
+that item's README or metadata.
 
 ## Scope
 

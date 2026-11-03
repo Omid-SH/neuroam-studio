@@ -1,5 +1,11 @@
 # NeuroAM Studio
 
+> **License:** NeuroAM Studio is publicly available at no cost for
+> non-commercial research and education. Commercial use, sale,
+> redistribution, and republication of the package or any part of it are
+> prohibited. Predefined models require their reference publications to be
+> cited. See [License](LICENSE.md) and [Model citations](MODEL_CITATIONS.md).
+
 **A reproducible, multiscale workflow for voxel bioelectric-field modelling
 and compartment-level neural simulation.**
 
@@ -71,6 +77,8 @@ ELECTRODES
 FORMATS
 LIMITATIONS
 VALIDATION
+LICENSE
+MODEL_CITATIONS
 ```
 
 ```{toctree}
@@ -96,7 +104,7 @@ National Science Foundation.
 
 ## Documentation status
 
-These pages describe NeuroAM Studio 0.4.0. Quantitative results are reported
+These pages describe NeuroAM Studio 0.4.1 (release tag `v0.4.01`). Quantitative results are reported
 with their model, numerical convention, and validation scope. Exploratory
 research notes, publication plans, and superseded reports are intentionally
 not included in the public documentation build.

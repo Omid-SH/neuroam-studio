@@ -1,0 +1,139 @@
+NeuroAM Studio Public Non-Commercial Research License 1.0
+
+Effective date: October 29, 2026
+
+Copyright (c) 2026 NeuroAM Studio copyright holders.
+All rights reserved except as expressly granted below.
+
+1. Definitions
+
+"Software" means NeuroAM Studio and every file made available in this
+repository under these terms, including source code, object code,
+documentation, configurations, examples, figures, sample data, anatomical
+models, neuronal models, electrode models, and modified versions of those
+materials.
+
+"Licensor" means each copyright holder who has authority to offer a part of
+the Software under these terms.
+
+"Non-Commercial Research Use" means use solely for education, personal study,
+academic research, or research by a nonprofit or governmental organization,
+where the use is not primarily intended for commercial advantage or monetary
+compensation.
+
+"Predefined Model" means any anatomical model, neuronal morphology,
+biophysical model, electrode definition, montage, configuration, sample
+dataset, or other research model supplied with the Software.
+
+2. Public, No-Cost Permission
+
+Subject to every condition in this license, the Licensor grants you a
+worldwide, non-exclusive, royalty-free, non-transferable license to download,
+run, inspect, and use the Software for Non-Commercial Research Use. You may
+modify the Software only for your own Non-Commercial Research Use and may not
+publish or distribute the modified Software.
+
+No fee is charged for the permissions granted by this license.
+
+3. Research Publication Is Allowed
+
+You may publish papers, theses, reports, presentations, figures, numerical
+results, and scientific conclusions produced by using the Software, provided
+that:
+
+  a. you do not include, republish, or distribute the Software or any part of
+     it as source code, object code, a package, supplementary software, model
+     files, data files, or another redistributable form;
+
+  b. you identify NeuroAM Studio as software used in the work and cite its
+     repository or archival software citation when one is provided; and
+
+  c. when a Predefined Model is used, you cite every reference publication
+     identified for that model in the model's accompanying README, metadata,
+     configuration, or the Model citations page in the documentation.
+
+The permission to publish research outputs does not grant permission to
+republish the Software itself.
+
+4. Prohibited Uses
+
+Without separate prior written permission from the applicable copyright
+holder, you may not:
+
+  a. use the Software for any commercial purpose, including paid consulting,
+     contract research primarily benefiting a for-profit entity, product
+     development, regulatory submissions for a commercial product, internal
+     research by a for-profit entity, advertising, or a monetized service;
+
+  b. sell, rent, lease, sublicense, monetize, or otherwise commercially
+     exploit the Software or access to it;
+
+  c. publish, redistribute, mirror, upload, transmit, or provide copies of the
+     Software, in whole or in part, whether modified or unmodified;
+
+  d. incorporate the Software or any part of it into another software package,
+     library, dataset, model collection, product, service, repository, or
+     publication supplement; or
+
+  e. remove or alter copyright, license, attribution, provenance, or citation
+     notices.
+
+Making the unmodified repository available through functionality that the
+Licensor has expressly enabled on its official public hosting service does not
+give you any broader right to redistribute or republish the Software
+elsewhere.
+
+5. Model Citations and Provenance
+
+Citation is a condition of this license whenever a Predefined Model is used.
+The required references are model-specific and may change as provenance is
+clarified. You must consult the version of the Model citations page and the
+model-specific README or metadata distributed with the version you use.
+
+Citation does not replace any separate permission required by a third-party
+model owner, data provider, publisher, or other rights holder.
+
+6. Third-Party Materials
+
+This license applies only to rights that a Licensor has authority to grant.
+Files that identify a different license, copyright holder, source, or set of
+terms remain subject to those separate terms. External dependencies are not
+licensed under this license. No rights are granted to third-party trademarks,
+patents, data, publications, or other materials merely because they are cited,
+described, or interoperable with the Software.
+
+7. No Sublicensing or Transfer
+
+The permissions in this license are personal to you. You may not sublicense,
+assign, or transfer them. A collaborator who obtains the Software from the
+official source must accept these terms independently.
+
+8. Termination
+
+Your permissions terminate automatically if you violate these terms. If this
+is your first violation and you cure it fully within 30 days after receiving
+written notice, the Licensor may reinstate your permissions in writing.
+Sections concerning citations, third-party rights, disclaimers, and liability
+survive termination.
+
+9. No Warranty
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE SOFTWARE IS PROVIDED "AS IS" AND
+WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT,
+ACCURACY, OR SAFETY. THE SOFTWARE IS A RESEARCH TOOL AND IS NOT MEDICAL ADVICE,
+A MEDICAL DEVICE, OR A SAFETY CERTIFICATION.
+
+10. Limitation of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, NO LICENSOR WILL BE LIABLE FOR ANY
+DIRECT, INDIRECT, SPECIAL, INCIDENTAL, CONSEQUENTIAL, EXEMPLARY, OR PUNITIVE
+DAMAGES, OR FOR ANY LOSS OF DATA, PROFITS, REVENUE, BUSINESS, OR GOODWILL,
+ARISING FROM OR RELATED TO THE SOFTWARE OR THESE TERMS, UNDER ANY LEGAL THEORY.
+
+11. No Implied Rights
+
+All rights not expressly granted are reserved. Any commercial use,
+redistribution, republication, incorporation into another work, or other use
+outside this license requires separate prior written permission from the
+applicable copyright holder.
