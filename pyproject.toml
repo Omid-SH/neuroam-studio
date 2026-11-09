@@ -21,6 +21,7 @@ dev = ["pytest>=7"]
 viewer = ["pyvista>=0.43"]
 viz3d = ["plotly>=5.18", "scikit-image>=0.21"]
 amg = ["pyamg>=5.0"]
+mcp = ["mcp>=2.3"]
 
 [project.scripts]
 neuroam = "neuroam.cli:main"
