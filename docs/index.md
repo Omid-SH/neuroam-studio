@@ -1,5 +1,10 @@
 # NeuroAM Studio
 
+[Get started](GETTING_STARTED.md) ·
+[GitHub source](https://github.com/Omid-SH/neuroam-studio) ·
+[Report an issue](https://github.com/Omid-SH/neuroam-studio/issues) ·
+[LazziLab](https://github.com/LazziLab)
+
 > **License:** NeuroAM Studio is publicly available at no cost for
 > non-commercial research and education. Commercial use, sale,
 > redistribution, and republication of the package or any part of it are
@@ -38,15 +43,17 @@ readers and writers for the existing model, mesh, field, and coupling formats.
 
 ## Start here
 
-Install the core package and run the small analytic example:
+The source is available from the official GitHub repository. Download it first:
 
 ```bash
-pip install -e .
-python examples/01_point_source_validation.py
+git clone https://github.com/Omid-SH/neuroam-studio.git
+cd neuroam-studio
 ```
 
-Then follow [Getting started](GETTING_STARTED.md) for installation options,
-the configuration workflow, and a first end-to-end run. See
+Follow [Getting started](GETTING_STARTED.md) to create an isolated Python
+environment, install the core package and run the bundled analytic example.
+It includes separate Windows and Linux/macOS instructions; Conda is optional
+for this core quick start. See
 [Architecture](ARCHITECTURE.md) for the system model and
 [Validation](VALIDATION.md) for the evidence supporting numerical and
 software correctness.

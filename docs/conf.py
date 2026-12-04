@@ -99,6 +99,20 @@ html_theme_options = {
 html_title = f"{project} {release}"
 html_static_path = ["_static"]
 
+# Keep a visible source link even when the hosting service does not inject
+# repository context. Versioned builds point at their actual source commit.
+html_context = {
+    "display_github": True,
+    "github_user": "Omid-SH",
+    "github_repo": "neuroam-studio",
+    "github_version": os.environ.get("READTHEDOCS_GIT_COMMIT_HASH", "master"),
+    "conf_py_path": "/docs/",
+}
+html_baseurl = os.environ.get(
+    "READTHEDOCS_CANONICAL_URL",
+    "https://neuroam-studio.readthedocs.io/en/latest/",
+)
+
 # `on_rtd` mirrors Read the Docs' own convention for detecting its build
 # environment, in case any future extension needs to branch on it.
 on_rtd = os.environ.get("READTHEDOCS") == "True"

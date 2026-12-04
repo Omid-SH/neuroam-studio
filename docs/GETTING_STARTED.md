@@ -4,21 +4,62 @@ This guide installs NeuroAM Studio, runs a self-contained verification
 example, and introduces the configuration-driven pipeline. Python 3.9 or
 newer is required.
 
+## Get the source
+
+The official source is
+[Omid-SH/neuroam-studio on GitHub](https://github.com/Omid-SH/neuroam-studio).
+The laboratory organization is [LazziLab](https://github.com/LazziLab);
+the personal repository remains the canonical home of this toolbox.
+
+Install [Python](https://www.python.org/downloads/) and
+[Git](https://git-scm.com/downloads), then open a terminal:
+
+```bash
+git clone https://github.com/Omid-SH/neuroam-studio.git
+cd neuroam-studio
+```
+
+Run the remaining commands from this `neuroam-studio` directory. The core
+quick start uses a generated model included in the repository. Larger
+laboratory anatomies and reference datasets are separate resources.
+
+The desktop GUI shown in development updates has not yet been published to
+the `master` branch. This guide covers the currently published command-line
+package. Use the [documentation homepage](index.md),
+[source repository](https://github.com/Omid-SH/neuroam-studio), and
+[issue tracker](https://github.com/Omid-SH/neuroam-studio/issues) to find the
+current instructions and report installation problems.
+
 ## Install the core package
 
 Create and activate an isolated environment, then install the project from the
 repository root:
 
-```bash
-python -m venv .venv
-# Linux or macOS
-source .venv/bin/activate
-# Windows PowerShell
-.venv\Scripts\Activate.ps1
+Windows PowerShell:
 
+```powershell
+py -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+Linux or macOS:
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
+
+Then install from the cloned repository:
+
+```bash
 python -m pip install --upgrade pip
 python -m pip install -e .
 ```
+
+If PowerShell blocks the activation script, use
+`.\.venv\Scripts\python.exe` in place of `python` in the commands below.
+For example, `.\.venv\Scripts\python.exe -m pip install -e .` installs
+inside this virtual environment without changing PowerShell's security policy.
 
 The core installation includes NumPy, SciPy, and Matplotlib. Optional features
 are available as extras:
@@ -40,6 +81,13 @@ Run the analytic point-source example:
 ```bash
 python examples/01_point_source_validation.py
 ```
+
+Successful execution prints the number of unknowns, solver residual and
+analytic comparison, then writes
+`examples/out/point_source_validation.png`. Open that image to inspect the
+comparison. The numerical values depend on the chosen grid and boundary
+conditions; successful execution alone does not validate a new anatomical
+model or a mixed-size mesh.
 
 To run the automated suite:
 

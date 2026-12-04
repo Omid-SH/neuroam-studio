@@ -1,5 +1,13 @@
 # NeuroAM Studio
 
+[Documentation](https://neuroam-studio.readthedocs.io/en/latest/) ·
+[Getting started](https://neuroam-studio.readthedocs.io/en/latest/GETTING_STARTED.html) ·
+[GitHub source](https://github.com/Omid-SH/neuroam-studio) ·
+[Report an issue](https://github.com/Omid-SH/neuroam-studio/issues)
+
+The canonical source repository is **Omid-SH/neuroam-studio**. The laboratory
+organization is [LazziLab](https://github.com/LazziLab).
+
 > **License:** Publicly available at no cost for non-commercial research and
 > education. Commercial use, sale, redistribution, and republication of the
 > package or any part of it are prohibited. Predefined models require their
@@ -19,8 +27,8 @@ sparse systems directly in Python.
 
 - **Direct sparse assembly, no netlist.** The admittance matrix is built
   in-memory straight from the voxel model (uniform) or from a `.mrm`
-  multiresolution mesh—verified *bit-for-bit identical* to the system produced
-  by a compatible `netgen` + solver workflow (see `docs/VALIDATION.md`)—without
+  multiresolution mesh—checked against compatible archived `netgen` + solver
+  results for the tested cases (see `docs/VALIDATION.md`)—without
   writing the multi-gigabyte `.net` text file.
 - **Electrodes as geometry, not index loops.** An electrode is a millimetre
   region (ring, dome, needle, cuff, swept wire, CSG of any of them) placed in
@@ -38,8 +46,9 @@ sparse systems directly in Python.
 - **Legacy-compatible I/O.** Reads/writes `.in`, `.model`, `.mrm`, `.net`,
   `.cur`, `.vof`, `.vavg`, raw volumes, coordinates and `.v` files — existing
   established models and hoc/NEURON workflows remain interoperable.
-- **Real-neuron registration.** Two reconstructed rat retinal ganglion cell
-  morphologies (D1, A2i) register into any solved field, anatomically aligned
+- **Real-neuron registration.** Two retinal ganglion cell reconstructions
+  (D1, A2i; exact species/source provenance remains unresolved) register into
+  a solved field, anatomically aligned
   by their own soma-to-dendrite axis to the local retinal radial direction —
   not dropped in at a fixed orientation. Shareable, self-contained 3D
   HTML views (`neuroam.viz3d`, no VTK needed) show placement, local field, and
@@ -60,15 +69,38 @@ sparse systems directly in Python.
 
 ## Install
 
+Start by downloading the source with [Git](https://git-scm.com/downloads):
+
 ```bash
-conda env create -f environment.yml     # or: pip install -e .
-conda activate neuroam
-pip install neuron                      # optional, for the NEURON driver
-pip install -e ".[viewer]"              # optional, interactive 3D viewer (PyVista)
-pip install -e ".[viz3d]"               # optional, shareable HTML 3D scenes (plotly + scikit-image)
-pip install -e ".[amg]"                 # optional, algebraic-multigrid preconditioner (pyamg)
-pip install -e ".[dev]"                 # optional, pytest for the test suite
+git clone https://github.com/Omid-SH/neuroam-studio.git
+cd neuroam-studio
 ```
+
+Install the core package and run its bundled verification example. On Windows
+PowerShell, with Python installed:
+
+```powershell
+py -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -e .
+.\.venv\Scripts\python.exe examples/01_point_source_validation.py
+```
+
+On Linux or macOS:
+
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install -e .
+.venv/bin/python examples/01_point_source_validation.py
+```
+
+The example writes `examples/out/point_source_validation.png`. See the
+[getting-started guide](https://neuroam-studio.readthedocs.io/en/latest/GETTING_STARTED.html)
+for activation, optional NEURON/AMG/viewer extras, Conda, and configuration runs.
+It starts with a generated model, so large anatomy downloads are not needed.
+
+The desktop GUI discussed in development updates is not yet included in the
+public `master` branch. These instructions run the published command-line
+toolbox; they do not install the unpublished GUI checkout.
 
 Nothing here is required to *import* `neuroam` — only `numpy`/`scipy`/
 `matplotlib` are non-optional runtime dependencies; everything else (NEURON,
@@ -198,7 +230,12 @@ docs/        GETTING_STARTED.md (installation and first run) · ARCHITECTURE.md
 
 ## Documentation
 
-Start with [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for the system
+Read the [public documentation](https://neuroam-studio.readthedocs.io/en/latest/)
+and [installation guide](https://neuroam-studio.readthedocs.io/en/latest/GETTING_STARTED.html).
+The site builds from this repository's `master` branch on Read the Docs;
+its homepage and each documentation page link back to the source.
+
+Then see [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) for the system
 map (~10 min read), then [`docs/DESIGN.md`](docs/DESIGN.md) for the
 module-by-module implementation walkthrough. A full API reference (built
 from the package's own docstrings) plus all of the above is also set up
@@ -209,11 +246,14 @@ pip install -r docs/requirements.txt
 sphinx-build -b html docs docs/_build/html
 ```
 
-This builds clean with zero warnings (`sphinx-build ... -W`), so it's ready
-to connect to a Read the Docs project (`.readthedocs.yaml` at the repo root
-already points at it) — that's a one-time manual step on readthedocs.org's
-own dashboard (import the repo, no config needed beyond what's already
-committed), not something this repo can do on its own.
+Use `sphinx-build -W -b html docs docs/_build/html` to check documentation
+changes locally. Hosting is already configured by `.readthedocs.yaml` and the
+Read the Docs project. A successful build publishes merged documentation
+changes; local edits alone do not update the public site.
+
+Agreement with a reference implementation and a small solver residual check
+the chosen discrete method. They do not by themselves establish continuum
+accuracy: mixed-size meshes require independent reference/refinement checks.
 
 ## Affiliation and funding
 

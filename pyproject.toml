@@ -26,6 +26,12 @@ mcp = ["mcp>=2.3"]
 [project.scripts]
 neuroam = "neuroam.cli:main"
 
+[project.urls]
+Homepage = "https://neuroam-studio.readthedocs.io/en/latest/"
+Documentation = "https://neuroam-studio.readthedocs.io/en/latest/"
+Repository = "https://github.com/Omid-SH/neuroam-studio"
+Issues = "https://github.com/Omid-SH/neuroam-studio/issues"
+
 [tool.setuptools.packages.find]
 include = ["neuroam*"]
 
