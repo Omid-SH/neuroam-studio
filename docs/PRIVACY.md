@@ -1,6 +1,19 @@
 # Documentation privacy and analytics
 
-Google Analytics is optional on the public NeuroAM Studio documentation.
+**GA4 collection is paused as of 4 December 2026.** Newly loaded documentation
+pages do not start our Google Analytics tag, including for browsers with a
+previously saved acceptance. Reload an older open tab to receive this change.
+The pause does not erase previously collected analytics or existing browser
+cookies, and does not control Read the Docs' own hosting services.
+
+## Previous optional analytics configuration
+
+The description below records the configuration before the pause. Its choice
+controls are not displayed while the integration is disabled. Collection will
+remain disabled while the responsible operator, notice and account settings
+are reviewed; this page is not a statement of legal clearance.
+
+When enabled, Google Analytics is optional on the public NeuroAM Studio documentation.
 Choose **Accept analytics** or **Decline analytics** in the banner. Both choices
 leave the documentation available. The **Analytics settings** button lets you
 revisit your choice on an enabled public page.
@@ -24,7 +37,8 @@ cookies and reloads the page to discard the loaded library. It cannot undo
 data already transmitted. Clearing browser site data also resets the preference.
 
 Google receives network information when its library and analytics requests
-are used; see [Google's privacy policy](https://policies.google.com/privacy).
+are used; see [how Google uses information from sites and apps that use its services](https://policies.google.com/technologies/partner-sites)
+and [Google's privacy policy](https://policies.google.com/privacy).
 GA4 account settings, including Enhanced Measurement, can add automatically
 collected events beyond our explicit page view. Those settings are managed
 separately from this documentation code; this page does not claim to verify

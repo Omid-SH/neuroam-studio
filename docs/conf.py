@@ -120,7 +120,10 @@ on_rtd = os.environ.get("READTHEDOCS") == "True"
 # First-party consent controls only. The Google library is inserted by this
 # local script after opt-in, never by the theme or a Sphinx analytics extension.
 # Fail closed for local builds, PR/external previews and unknown build types.
-analytics_public_build = on_rtd and os.environ.get("READTHEDOCS_VERSION_TYPE") in {
+# Paused while the responsible operator, privacy notice and account settings
+# are reviewed. Existing saved acceptance must not bypass this switch.
+analytics_enabled = False
+analytics_public_build = analytics_enabled and on_rtd and os.environ.get("READTHEDOCS_VERSION_TYPE") in {
     "branch", "tag",
 }
 html_js_files = [

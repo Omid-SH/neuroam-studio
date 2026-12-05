@@ -2,6 +2,9 @@
 (function () {
     "use strict";
     var source = document.currentScript;
+    // Also stop older enabled HTML when it fetches this updated script.
+    // Re-enabling requires a completed privacy review and fresh consent.
+    var analyticsEnabled = false;
     var measurementId = "G-M1BVX552HZ";
     var disableKey = "ga-disable-" + measurementId;
     var storageKey = "neuroam-docs-analytics-consent-v1";
@@ -11,7 +14,7 @@
     if (window.__neuroamDocsAnalyticsInitialized) { return; }
     window.__neuroamDocsAnalyticsInitialized = true;
     window[disableKey] = true;
-    if (!source || source.getAttribute("data-neuroam-analytics-enabled") !== "true" ||
+    if (!analyticsEnabled || !source || source.getAttribute("data-neuroam-analytics-enabled") !== "true" ||
             window.location.protocol !== "https:" || window.location.hostname !== canonicalHost ||
             (window.location.port && window.location.port !== "443")) { return; }
 
