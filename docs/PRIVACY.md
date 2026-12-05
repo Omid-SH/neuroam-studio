@@ -1,55 +1,24 @@
 # Documentation privacy and analytics
 
-**GA4 collection is paused as of 4 December 2026.** Newly loaded documentation
-pages do not start our Google Analytics tag, including for browsers with a
-previously saved acceptance. Reload an older open tab to receive this change.
-The pause does not erase previously collected analytics or existing browser
-cookies, and does not control Read the Docs' own hosting services.
+The NeuroAM Studio documentation does not include a project-installed visitor
+tracker. Google Analytics was removed on 5 December 2026 and will not be used.
+No analytics consent banner or Google tracking code is installed by this project.
 
-## Previous optional analytics configuration
+Usage reporting is limited to information provided by Read the Docs and GitHub.
+Read the Docs' built-in traffic analytics reports page views rather than unique
+visitors. Availability depends on the project's Read the Docs settings.
+GitHub provides repository views, clone statistics and release-asset downloads
+through its own service. These figures do not identify installed toolbox users.
 
-The description below records the configuration before the pause. Its choice
-controls are not displayed while the integration is disabled. Collection will
-remain disabled while the responsible operator, notice and account settings
-are reviewed; this page is not a statement of legal clearance.
+Read the Docs and GitHub operate their own hosting, logging and other services;
+removing our tracker does not disable those services. See
+[Read the Docs' privacy policy](https://about.readthedocs.com/privacy-policy/)
+and [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-When enabled, Google Analytics is optional on the public NeuroAM Studio documentation.
-Choose **Accept analytics** or **Decline analytics** in the banner. Both choices
-leave the documentation available. The **Analytics settings** button lets you
-revisit your choice on an enabled public page.
+Removal does not erase data that may previously have reached Google, or existing
+browser cookies and saved preferences. Clearing site data in your browser removes
+local cookies and preferences; this does not delete server-side records.
+Reload older open documentation tabs to receive the current site.
 
-Our GA4 tag (`G-M1BVX552HZ`) is not loaded before acceptance. Declining does not
-load it or send our consent-only pings. A choice is stored in this site's browser
-storage for up to 180 days. If storage is blocked, your choice still works for
-the current page, but you may be asked again after navigation.
-
-After acceptance, our code requests one page view with the documentation page
-path, a fixed documentation title and an empty referrer. It does not intentionally
-send names, email addresses, user IDs, search terms or URL query strings. Our
-tag is disabled on local builds, pull-request previews, other hostnames, and
-pages opened with a query string or fragment. Advertising consent stays denied;
-Google signals and ad personalization are disabled by our tag settings.
-
-GA4 can use first-party analytics cookies to estimate visits and sessions.
-Our analytics cookies use the `neuroamdocs` prefix with an expiry of up to
-180 days. Withdrawing acceptance disables our tag, removes its accessible
-cookies and reloads the page to discard the loaded library. It cannot undo
-data already transmitted. Clearing browser site data also resets the preference.
-
-Google receives network information when its library and analytics requests
-are used; see [how Google uses information from sites and apps that use its services](https://policies.google.com/technologies/partner-sites)
-and [Google's privacy policy](https://policies.google.com/privacy).
-GA4 account settings, including Enhanced Measurement, can add automatically
-collected events beyond our explicit page view. Those settings are managed
-separately from this documentation code; this page does not claim to verify
-or sanitize every payload produced by Google's service.
-
-Only visitors who accept and whose browsers permit analytics contribute to
-these measurements, so they are partial usage estimates, not a complete count
-of readers or users. Read the Docs separately operates this hosting service
-and may provide its own analytics, addons or advertising; our choice controls
-our GA4 tag, not the host's services. See
-[Read the Docs privacy information](https://about.readthedocs.com/privacy-policy/).
-
-This documentation integration adds no tracking to the Python package,
-desktop application, simulations, local exports or GitHub repository.
+The project adds no usage tracking to the Python package, desktop application,
+simulations or local exports.

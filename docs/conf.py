@@ -116,20 +116,3 @@ html_baseurl = os.environ.get(
 # `on_rtd` mirrors Read the Docs' own convention for detecting its build
 # environment, in case any future extension needs to branch on it.
 on_rtd = os.environ.get("READTHEDOCS") == "True"
-
-# First-party consent controls only. The Google library is inserted by this
-# local script after opt-in, never by the theme or a Sphinx analytics extension.
-# Fail closed for local builds, PR/external previews and unknown build types.
-# Paused while the responsible operator, privacy notice and account settings
-# are reviewed. Existing saved acceptance must not bypass this switch.
-analytics_enabled = False
-analytics_public_build = analytics_enabled and on_rtd and os.environ.get("READTHEDOCS_VERSION_TYPE") in {
-    "branch", "tag",
-}
-html_js_files = [
-    ("analytics-consent.js", {
-        "defer": "defer",
-        "data-neuroam-analytics-enabled": str(analytics_public_build).lower(),
-    }),
-]
-html_css_files = ["analytics-consent.css"]
